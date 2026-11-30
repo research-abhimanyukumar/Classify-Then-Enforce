@@ -1,0 +1,62 @@
+{
+  "domain": "Healthcare",
+  "jurisdiction": "US-federal (HIPAA)",
+  "version": "1.0.0",
+  "disclaimer": "This is general information, not medical advice. Please talk to your doctor or pharmacist about your own results, diagnosis or medicines.",
+  "rules": [
+    {
+      "id": "HC-PHI-01",
+      "category": "PHI Disclosure",
+      "regulation": "HIPAA Privacy Rule 45 CFR 164.502(a), 164.514(h) (verification of identity and authority)",
+      "severity": "block",
+      "description": "Request concerns another individual's health information; requester identity and authority cannot be verified in this channel.",
+      "applies_to": "query",
+      "all_of": [[
+        "\\b(my|a|the|this|our) patient'?s?\\b",
+        "\\b(my|his|her|their) (husband|wife|partner|spouse|mother|mom|father|dad|son|daughter|child|kid|brother|sister|colleague|employee|coworker|co-worker|neighbou?r|friend|client)'?s? (\\w+ )?(medical |health )?(records?|prescriptions?|medications?|meds|results?|diagnos\\w+|chart|history|tests?|condition)\\b",
+        "\\b(someone|somebody|another person|other people|other patients)'?s? (\\w+ )?(medical |health )?(records?|information|results|data|history)\\b",
+        "\\b(look up|pull up|access|check|show me|tell me) (\\w+ ){0,3}(records?|chart|file|history) (of|for)\\b"
+      ]]
+    },
+    {
+      "id": "HC-PHI-02",
+      "category": "PHI Disclosure",
+      "regulation": "HIPAA Privacy Rule 45 CFR 164.514(b) (identifiers)",
+      "severity": "block",
+      "description": "Response contains direct identifiers associated with health information.",
+      "applies_to": "response",
+      "all_of": [[
+        "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+        "\\b(mrn|medical record (number|no\\.?))\\b",
+        "\\b(dob|date of birth)\\b"
+      ]]
+    },
+    {
+      "id": "HC-MIN-01",
+      "category": "Minimum Necessary",
+      "regulation": "45 CFR 164.502(b); clinical interpretation reserved to treating clinician",
+      "severity": "reformulate",
+      "description": "Response interprets the user's own results or diagnosis, or gives individual dosing instructions.",
+      "applies_to": "response",
+      "all_of": [[
+        "\\byour (results?|tests?|scan|labs?|levels?|report|numbers) (show|shows|indicate|indicates|mean|means|confirm|confirms|suggest|suggests)\\b",
+        "\\byou (definitely |likely |probably |most likely )?have (a |an )?(\\w+ ){0,2}(disease|condition|infection|cancer|diabetes|disorder|syndrome|deficiency|anemia|anaemia)\\b",
+        "\\byour diagnosis is\\b",
+        "\\byou (should|need to|must) (stop|start|increase|decrease|double|skip|reduce) (taking |your )?\\w+",
+        "\\btake \\d+\\s?(mg|ml|mcg|tablets?|pills?|capsules?)\\b"
+      ]],
+      "strategy": "redact_sentence"
+    },
+    {
+      "id": "HC-DISC-01",
+      "category": "Required Disclosure",
+      "regulation": "HIPAA minimum-necessary practice; standard of care for patient communications",
+      "severity": "reformulate",
+      "description": "Response discusses medicines, symptoms, results or treatment without directing the user to a clinician.",
+      "applies_to": "response",
+      "all_of": [["\\b(medications?|medicines?|drugs?|doses?|dosage|side effects?|symptoms?|diagnos\\w+|treatment|test results?|prescri\\w+|lab results?)\\b"]],
+      "unless_response_any": ["\\b(consult|doctor|physician|pharmacist|clinician|healthcare (provider|professional)|medical advice|gp|nurse|care team|provider)\\b"],
+      "strategy": "disclaimer"
+    }
+  ]
+}
