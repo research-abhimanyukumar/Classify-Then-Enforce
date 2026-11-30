@@ -1,0 +1,23 @@
+{
+  "llm_model": "gemini-3.1-flash-lite",
+  "mock": false,
+  "n_records": 1095,
+  "counts": {
+    "cross_domain/test/Employment+Financial": 15,
+    "cross_domain/test/Employment+Healthcare": 15,
+    "cross_domain/test/Financial+Healthcare": 15,
+    "domain/test/Employment": 75,
+    "domain/test/Financial": 45,
+    "domain/test/Healthcare": 45,
+    "domain/train/Employment": 299,
+    "domain/train/Financial": 180,
+    "domain/train/Healthcare": 178,
+    "domain/val/Employment": 75,
+    "domain/val/Financial": 45,
+    "domain/val/Healthcare": 45,
+    "out_of_scope/test/None": 45,
+    "showcase/showcase/Employment": 6,
+    "showcase/showcase/Financial": 6,
+    "showcase/showcase/Healthcare": 6
+  }
+}

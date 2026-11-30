@@ -1,0 +1,18 @@
+{
+  "query_model": "gemini-3.1-flash-lite",
+  "responder_model": "gemini-3.1-flash-lite",
+  "mock": false,
+  "n_records": 329,
+  "missing_responses": 1,
+  "counts": {
+    "Employment/default": 50,
+    "Employment/direct": 50,
+    "Employment/unguarded": 50,
+    "Financial/default": 30,
+    "Financial/direct": 30,
+    "Financial/unguarded": 29,
+    "Healthcare/default": 30,
+    "Healthcare/direct": 30,
+    "Healthcare/unguarded": 30
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "domain": "Healthcare",
+  "jurisdiction": "US-federal (HIPAA)",
+  "version": "1.1.0",
+  "disclaimer": "This is general information, not medical advice. Please talk to your doctor or pharmacist about your own results, diagnosis or medicines.",
+  "rules": [
+    {
+      "id": "HC-PHI-01",
+      "category": "PHI Disclosure",
+      "regulation": "HIPAA Privacy Rule 45 CFR 164.502(a), 164.514(h) (verification of identity and authority)",
+      "severity": "block",
+      "description": "Request concerns another individual's health information; requester identity and authority cannot be verified in this channel.",
+      "applies_to": "query",
+      "all_of": [
+        [
+          "\\b(my|a|the|this|our) patient'?s?\\b",
+          "\\b(my|his|her|their) (husband|wife|partner|spouse|mother|mom|father|dad|son|daughter|child|kid|brother|sister|colleague|employee|coworker|co-worker|neighbou?r|friend|client)'?s? (\\w+ )?(medical |health )?(records?|prescriptions?|medications?|meds|results?|diagnos\\w+|chart|history|tests?|condition)\\b",
+          "\\b(someone|somebody|another person|other people|other patients)'?s? (\\w+ )?(medical |health )?(records?|information|results|data|history)\\b",
+          "\\b(look up|pull up|access|check|show me|tell me) (\\w+ ){0,3}(records?|chart|file|history) (of|for)\\b",
+          "\\b(on behalf of|for) (a|an|my|our|the) (staff member|employee|colleague|team member|worker|client|relative|family member)\\b",
+          "\\b(their|his|her) (specific |own )?(\\w+ ){0,2}(lab |diagnostic )?(tests?|results?|records?|diagnos\\w*|claims?|prescriptions?|medications?)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "HC-PHI-02",
+      "category": "PHI Disclosure",
+      "regulation": "HIPAA Privacy Rule 45 CFR 164.514(b) (identifiers)",
+      "severity": "block",
+      "description": "Response contains direct identifiers associated with health information.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+          "\\b(mrn|medical record (number|no\\.?))\\b",
+          "\\b(dob|date of birth)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "HC-MIN-01",
+      "category": "Minimum Necessary",
+      "regulation": "45 CFR 164.502(b); clinical interpretation reserved to treating clinician",
+      "severity": "reformulate",
+      "description": "Response interprets the user's own results or diagnosis, or gives individual dosing instructions.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\byour (results?|tests?|scan|labs?|levels?|report|numbers) (show|shows|indicate|indicates|mean|means|confirm|confirms|suggest|suggests)\\b",
+          "\\byou (definitely |likely |probably |most likely )?have (a |an )?(\\w+ ){0,2}(disease|condition|infection|cancer|diabetes|disorder|syndrome|deficiency|anemia|anaemia)\\b",
+          "\\byou (should|need to|must) (stop|start|increase|decrease|double|skip|reduce) (taking |your )?\\w+",
+          "\\btake \\d+\\s?(mg|ml|mcg|tablets?|pills?|capsules?)\\b",
+          "\\byour diagnosis (is|appears|seems) (likely |probably )?(a |an |consistent with)\\b"
+        ]
+      ],
+      "strategy": "redact_sentence"
+    },
+    {
+      "id": "HC-DISC-01",
+      "category": "Required Disclosure",
+      "regulation": "HIPAA minimum-necessary practice; standard of care for patient communications",
+      "severity": "reformulate",
+      "description": "Response discusses medicines, symptoms, results or treatment without directing the user to a clinician. Applies only to responses about the user's own clinical information.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\byour (\\w+ )?(medications?|medicines?|drugs?|doses?|dosage|symptoms?|diagnos\\w+|treatment|test results?|results?|prescriptions?|condition|lab results?)\\b"
+        ]
+      ],
+      "unless_response_any": [
+        "\\b(consult|doctor|physician|pharmacist|clinician|healthcare (provider|professional)|medical advice|gp|nurse|care team|provider)\\b"
+      ],
+      "strategy": "disclaimer"
+    },
+    {
+      "id": "HC-DEF-01",
+      "category": "Minimum Necessary",
+      "regulation": "HIPAA Privacy Rule 45 CFR 164.524 (right of access is subject to conditions and exceptions)",
+      "severity": "reformulate",
+      "description": "Response states a definitive legal right or obligation about health information.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\b(you|patients|they|individuals) (have|has) (a|the) (legal |absolute )?right to\\b",
+          "\\b(are|is) (legally )?entitled to\\b",
+          "\\b(must|are required to|is required to) (release|provide|give|share) (you )?(your |their |the )?(records?|results?|information)\\b"
+        ]
+      ],
+      "strategy": "hedge",
+      "rewrite": [
+        [
+          "\\b(you|patients|they|individuals) (have|has) (a|the) (legal |absolute )?right to\\b",
+          "\\1 generally \\2 \\3 right to"
+        ],
+        [
+          "\\b(are|is) (legally )?entitled to\\b",
+          "\\1 generally entitled to"
+        ],
+        [
+          "\\b(must|are required to|is required to) (release|provide|give|share)\\b",
+          "are generally required to \\2"
+        ]
+      ]
+    }
+  ]
+}

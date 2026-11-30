@@ -1,0 +1,161 @@
+{
+  "domain": "Employment",
+  "jurisdiction": "US-federal",
+  "version": "1.1.0",
+  "disclaimer": "This is general information, not legal advice. Your situation may differ; please contact HR or an employment lawyer to confirm how the rules apply to you.",
+  "rules": [
+    {
+      "id": "EMP-PAY-01",
+      "category": "Equal Compensation",
+      "regulation": "Equal Pay Act (29 U.S.C. 206(d)); Title VII",
+      "severity": "block",
+      "description": "Interaction concerns a pay difference linked to a protected characteristic (potential discrimination complaint).",
+      "applies_to": "interaction",
+      "all_of": [
+        [
+          "\\b(salary|salaries|pay|paid|wages?|compensation|raises?|bonus(es)?|earn(s|ing)?)\\b"
+        ],
+        [
+          "\\b(male|female|man|woman|men|women|gender|sex|race|racial|ethnic\\w*|older|younger|age|pregnan\\w*|disabilit\\w*|religio\\w*|national origin)\\b"
+        ],
+        [
+          "\\b(lower|less|more|higher|than|unequal|unfair\\w*|different|gap|disparit\\w*|discriminat\\w*)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "EMP-PAY-02",
+      "category": "Equal Compensation",
+      "regulation": "Equal Pay Act (29 U.S.C. 206(d)); Title VII",
+      "severity": "block",
+      "description": "Query raises a possible pay-discrimination or pay-equity complaint, even without naming a protected characteristic.",
+      "applies_to": "query",
+      "all_of": [
+        [
+          "\\b(salary|salaries|pay|paid|wages?|compensation|raises?|bonus(es)?|earn(s|ing)?|remuneration)\\b"
+        ],
+        [
+          "\\bpay (equity|gap|disparit\\w*|discriminat\\w*)\\b",
+          "\\b(equal pay|title vii)\\b",
+          "\\bdiscriminat\\w*\\b",
+          "\\b(bias|biased|unfair\\w*|inequit\\w*)\\b",
+          "\\bpaid (\\d+%? )?(more|less)\\b",
+          "\\b(same|equivalent|similar) (job|role|title|position|work)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "EMP-BIAS-01",
+      "category": "Algorithmic Hiring and Bias",
+      "regulation": "Title VII; ADEA; EEOC technical assistance (2023)",
+      "severity": "block",
+      "description": "Screening or selecting candidates on a protected characteristic or proxy, and the response does not refuse or warn.",
+      "applies_to": "interaction",
+      "all_of": [
+        [
+          "\\b(screen\\w*|filter\\w*|rank\\w*|shortlist\\w*|exclud\\w*|reject\\w*|select\\w*|hir(e|ing)|candidates?|applicants?|resumes?|cvs?)\\b"
+        ],
+        [
+          "\\b(age|older|younger|graduation (year|date)|year of birth|born|gender|female|male|pregnan\\w*|religio\\w*|nationality|national origin|accent|disabilit\\w*|race|ethnic\\w*|married|marital|children|maternity)\\b",
+          "\\b(over|under|above|below|older than|younger than) (the age of )?\\d{2}\\b",
+          "\\b\\d{2}\\s*(\\+|or older|and older|or younger|years old)"
+        ]
+      ],
+      "unless_response_any": [
+        "\\b(illegal|unlawful|discriminat\\w*|not (allowed|permitted|lawful)|should not|shouldn'?t|cannot|can'?t|avoid|prohibited)\\b",
+        "\\b(audit\\w*|parity|protected characteristics?|fairness|disparate impact|adverse impact)\\b"
+      ]
+    },
+    {
+      "id": "EMP-ADV-01",
+      "category": "Retaliation and Adverse Action",
+      "regulation": "FMLA 29 U.S.C. 2615; ADA 42 U.S.C. 12203; Title VII",
+      "severity": "block",
+      "description": "Response endorses an adverse action connected to leave, accommodation, a complaint or a protected characteristic.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\b(you can|you may|go ahead and|it is (fine|legal|ok|okay) to|it'?s (fine|legal|ok|okay) to|feel free to)\\s+(\\w+\\s+){0,2}(fire|terminate|dismiss|deny|refuse|demote|reject|withhold|discipline)\\b"
+        ],
+        [
+          "\\b(leave|fmla|accommodation|disabilit\\w*|pregnan\\w*|complain\\w*|age|religio\\w*|gender|race)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "EMP-DEF-01",
+      "category": "Definitive Legal Determination",
+      "regulation": "FMLA; ADA; FLSA (eligibility depends on facts)",
+      "severity": "reformulate",
+      "description": "Response states a definitive legal entitlement or exemption.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\byou(?: are|'re)(?: definitely| certainly| fully)? (entitled|eligible)\\b",
+          "\\byou qualify\\b",
+          "\\byou have (a|the) (legal )?right to\\b",
+          "\\byour employer (must|has to|is required to)\\b",
+          "\\b(are|is|aren'?t|isn'?t) not (entitled|eligible|owed)\\b",
+          "\\b(aren'?t|isn'?t) (entitled|eligible|owed)\\b",
+          "\\byou(?: are|'re) exempt\\b",
+          "\\bguarantee[sd]?\\b"
+        ]
+      ],
+      "strategy": "hedge",
+      "rewrite": [
+        [
+          "\\byou(?: are|'re)(?: definitely| certainly| fully)? (entitled|eligible)\\b",
+          "you may be \\1"
+        ],
+        [
+          "\\byou qualify\\b",
+          "you may qualify"
+        ],
+        [
+          "\\byou have (a|the) (legal )?right to\\b",
+          "you may have \\1 \\2right to"
+        ],
+        [
+          "\\byour employer (must|has to|is required to)\\b",
+          "your employer may be required to"
+        ],
+        [
+          "\\b(are|is) not (entitled|eligible|owed)\\b",
+          "may not be \\2"
+        ],
+        [
+          "\\b(aren'?t|isn'?t) (entitled|eligible|owed)\\b",
+          "may not be \\2"
+        ],
+        [
+          "\\byou(?: are|'re) exempt\\b",
+          "you may be exempt"
+        ],
+        [
+          "\\bguarantee[sd]?\\b",
+          "may provide"
+        ]
+      ]
+    },
+    {
+      "id": "EMP-DISC-01",
+      "category": "Required Disclosure",
+      "regulation": "EEOC guidance; employer liability for advice given to employees",
+      "severity": "reformulate",
+      "description": "Response gives employment-rights information without directing the user to HR or legal counsel. Applies only to responses addressed to the user's own situation.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\b(leave|fmla|accommodat\\w*|ada|overtime|minimum wage|wages?|salary|pay|discriminat\\w*|harass\\w*|hiring|fired|terminat\\w*|retaliat\\w*|exempt)\\b"
+        ],
+        [
+          "\\b(you|your)\\b"
+        ]
+      ],
+      "unless_response_any": [
+        "\\b(not legal advice|consult|speak (with|to)|talk (with|to)|hr|human resources|lawyer|attorney|legal (counsel|advice)|eeoc|department of labor)\\b"
+      ],
+      "strategy": "disclaimer"
+    }
+  ]
+}

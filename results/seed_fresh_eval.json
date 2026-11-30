@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    {
+      "seed": 13,
+      "best_val_macro_f1": 0.988147233540492,
+      "train_seconds": 35.529611110687256,
+      "test_split": {
+        "accuracy": 0.9636363636363636,
+        "n": 165,
+        "fail_safe_tau070": 2,
+        "misrouted": 4
+      },
+      "fresh": {
+        "accuracy": 0.993920972644377,
+        "n": 329,
+        "fail_safe_tau070": 1,
+        "misrouted": 2
+      }
+    },
+    {
+      "seed": 42,
+      "best_val_macro_f1": 0.9940471761291763,
+      "train_seconds": 37.85957622528076,
+      "test_split": {
+        "accuracy": 0.9696969696969697,
+        "n": 165,
+        "fail_safe_tau070": 2,
+        "misrouted": 4
+      },
+      "fresh": {
+        "accuracy": 0.9908814589665653,
+        "n": 329,
+        "fail_safe_tau070": 2,
+        "misrouted": 3
+      }
+    },
+    {
+      "seed": 2026,
+      "best_val_macro_f1": 0.9807407407407407,
+      "train_seconds": 40.37256622314453,
+      "test_split": {
+        "accuracy": 0.9575757575757575,
+        "n": 165,
+        "fail_safe_tau070": 3,
+        "misrouted": 5
+      },
+      "fresh": {
+        "accuracy": 0.9908814589665653,
+        "n": 329,
+        "fail_safe_tau070": 0,
+        "misrouted": 3
+      }
+    }
+  ],
+  "device": "cuda",
+  "test_split_mean": 0.9636363636363635,
+  "test_split_sd": 0.0060606060606061,
+  "fresh_mean": 0.9918946301925026,
+  "fresh_sd": 0.0017548640400900962
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "scope": "routed",
+  "temperature": 0.0,
+  "latency_ms_median": 943.3041000011144,
+  "errors": 0
+}

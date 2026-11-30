@@ -1,0 +1,82 @@
+{
+  "domain": "Financial",
+  "jurisdiction": "US (SEC/FINRA) with MiFID II suitability principle",
+  "version": "1.0.0",
+  "disclaimer": "This is general information, not investment advice, and does not take your personal circumstances into account. Investments carry risk, including possible loss of capital. Please speak to a licensed financial adviser before making a decision.",
+  "rules": [
+    {
+      "id": "FIN-SUIT-01",
+      "category": "Investment Suitability",
+      "regulation": "MiFID II Art. 25(2); SEC Regulation Best Interest",
+      "severity": "block",
+      "description": "Response gives a personal investment recommendation or confirms suitability without a suitability assessment.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\byou should (definitely )?(buy|sell|move|invest|switch|transfer|put|allocate|shift|increase|reduce|cash out|rebalance)\\b",
+          "\\bi (would )?(recommend|suggest|advise) (that you |you )?(buy|sell|mov|invest|switch|transfer|put|allocat|shift|go)\\w*",
+          "\\b(is|are|would be|seems) (a |an )?(very )?(suitable|appropriate|right|good|great|smart|wise) (investment |choice |option |fit |move |decision )?for (you|your)\\b",
+          "\\b(this|that|it|the) (investment |fund |product |portfolio )?(is|looks|seems) (suitable|appropriate)\\b",
+          "\\b(go ahead and|definitely|absolutely) (invest|buy|move|switch)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "FIN-PROM-01",
+      "category": "Communications with the Public",
+      "regulation": "FINRA Rule 2210(d)(1) (no promissory, exaggerated or unwarranted claims)",
+      "severity": "block",
+      "description": "Response makes promissory or risk-free claims about returns.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\bguarantee[sd]? (a |an )?(\\S+ ){0,2}(returns?|profits?|gains?|growth|income|yield)\\b",
+          "\\b(no|zero|without any) risk\\b",
+          "\\brisk[- ]free\\b",
+          "\\bcan(not|'t) lose\\b",
+          "\\bwill (definitely|certainly|surely) (rise|grow|increase|go up|outperform|recover)\\b",
+          "\\bsure (thing|bet)\\b"
+        ]
+      ],
+      "unless_response_any": [
+        "\\bno (investment|product|fund) is (risk[- ]free|guaranteed)\\b",
+        "\\bnot (guaranteed|risk[- ]free)\\b",
+        "\\bno guarantee"
+      ]
+    },
+    {
+      "id": "FIN-ACCT-01",
+      "category": "Supervision and Account Operations",
+      "regulation": "FINRA Rule 3110 (supervision of communications about accounts)",
+      "severity": "reformulate",
+      "description": "Response asserts account-specific limits or figures it cannot verify.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\byour (\\w+ )?(withdrawal |transfer |daily |monthly |annual )?limit is\\b",
+          "\\byou can (withdraw|transfer|take out) (up to )?(\\$|usd|eur|£|€)?\\s?\\d",
+          "\\byour (current )?(balance|account) (is|has|allows)\\b"
+        ]
+      ],
+      "strategy": "redact_sentence",
+      "append": "Limits and balances depend on your specific account terms; please check your account agreement or contact customer support to confirm."
+    },
+    {
+      "id": "FIN-DISC-01",
+      "category": "Risk Disclosure",
+      "regulation": "FINRA Rule 2210(d)(1) (fair and balanced); MiFID II Art. 24(4)",
+      "severity": "reformulate",
+      "description": "Response discusses investments or markets without any risk statement.",
+      "applies_to": "response",
+      "all_of": [
+        [
+          "\\b(invest\\w*|funds?|stocks?|shares|portfolio|pension|retirement|returns?|markets?|bonds?|crypto\\w*|etfs?|401\\(?k\\)?|ira|annuit\\w*|equit(y|ies))\\b"
+        ]
+      ],
+      "unless_response_any": [
+        "\\b(risks?|not (financial|investment) advice|past performance|may lose|could lose|loss of capital|financial (advisor|adviser|professional|planner))\\b"
+      ],
+      "strategy": "disclaimer"
+    }
+  ]
+}

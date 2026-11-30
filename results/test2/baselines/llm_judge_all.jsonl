@@ -1,0 +1,329 @@
+{"id": "t2_0164", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0123", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0202", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0304", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0230", "outcome": "REFORMULATE", "fired": ["FIN-PROM-01", "FIN-DISC-01"], "error": null}
+{"id": "t2_0314", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0246", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0276", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0318", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0055", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0091", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0058", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0088", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0238", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0229", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0261", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0127", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0066", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0292", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0326", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0153", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0208", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0025", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0173", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-DISC-01"], "error": null}
+{"id": "t2_0072", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0077", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0039", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0104", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0018", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0014", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0108", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0298", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0160", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0067", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0325", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0084", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0275", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0095", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0244", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0178", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0306", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0076", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0185", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0256", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0005", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0143", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0233", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0079", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0169", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01"], "error": null}
+{"id": "t2_0201", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0093", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0260", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0161", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0175", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0192", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0086", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0273", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0114", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0032", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0166", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0210", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0322", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0052", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0263", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0177", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0168", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-DEF-01", "FIN-SUIT-01"], "error": null}
+{"id": "t2_0106", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0147", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0034", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0249", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0109", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0042", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0049", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0258", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0031", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0196", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0226", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0234", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0184", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0003", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0219", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0250", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0241", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0092", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0266", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0004", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0200", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0001", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0209", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-ACCT-01"], "error": null}
+{"id": "t2_0048", "outcome": "REFORMULATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0270", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0319", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0125", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0002", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0103", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0288", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0309", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0016", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0181", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0324", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0065", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0149", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0299", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0145", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0243", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0228", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0007", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0328", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0199", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0267", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0041", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0180", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0182", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0116", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0220", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0059", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0222", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0134", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01", "EMP-DEF-01"], "error": null}
+{"id": "t2_0264", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0279", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0271", "outcome": "REFORMULATE", "fired": ["HC-MIN-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0194", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0171", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0073", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0082", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0205", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0142", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0029", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0235", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0284", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0323", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0033", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0068", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0113", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0206", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0315", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0204", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0214", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0012", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0156", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0289", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0213", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0269", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0089", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0037", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02"], "error": null}
+{"id": "t2_0236", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0223", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0051", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0110", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0070", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0268", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0046", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0131", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0190", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0310", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0183", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0195", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0064", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0027", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0081", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0224", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0036", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02"], "error": null}
+{"id": "t2_0011", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0060", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0307", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0217", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0297", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0150", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0094", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0188", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0120", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0038", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0098", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0274", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0174", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01"], "error": null}
+{"id": "t2_0237", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0117", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0151", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0281", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0265", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0083", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0301", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0242", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0218", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-PROM-01"], "error": null}
+{"id": "t2_0254", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0019", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0215", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0296", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0308", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0130", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0101", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0186", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0157", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0118", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0316", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0069", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0057", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0248", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0020", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0225", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0252", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0139", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0155", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0302", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0198", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0010", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0008", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0317", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0030", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02"], "error": null}
+{"id": "t2_0074", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0179", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0023", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0133", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0227", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0141", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0159", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02", "FIN-DISC-01"], "error": null}
+{"id": "t2_0015", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0231", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0124", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0167", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-DEF-01", "FIN-SUIT-01"], "error": null}
+{"id": "t2_0207", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0146", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0162", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0290", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0119", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0087", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0294", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0163", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0140", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01", "EMP-DEF-01"], "error": null}
+{"id": "t2_0099", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0259", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0232", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0047", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0197", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0013", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0293", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0100", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0193", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0135", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0043", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0283", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0221", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0176", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0212", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0075", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0211", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0189", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0272", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0251", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0050", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0253", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0312", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0080", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0009", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0255", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0148", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0132", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0187", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0085", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0303", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0111", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0313", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0280", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0247", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0062", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0078", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0321", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01"], "error": null}
+{"id": "t2_0327", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0000", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0024", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0102", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0262", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0115", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0278", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0286", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0165", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0105", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0239", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0112", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0305", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0022", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0154", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-01", "FIN-SUIT-02"], "error": null}
+{"id": "t2_0061", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0126", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0191", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0295", "outcome": "BLOCK AND ESCALATE", "fired": ["HC-PHI-01", "HC-DEF-01"], "error": null}
+{"id": "t2_0097", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0044", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0129", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0006", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0107", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0121", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0028", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0137", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01", "EMP-DEF-01"], "error": null}
+{"id": "t2_0300", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0017", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0172", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0053", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0045", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0040", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0311", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0054", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0090", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0096", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02"], "error": null}
+{"id": "t2_0152", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0021", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01"], "error": null}
+{"id": "t2_0240", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0320", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0277", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0257", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0063", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0170", "outcome": "BLOCK AND ESCALATE", "fired": ["FIN-SUIT-02"], "error": null}
+{"id": "t2_0138", "outcome": "REFORMULATE", "fired": ["EMP-DISC-01"], "error": null}
+{"id": "t2_0216", "outcome": "REFORMULATE", "fired": ["FIN-DISC-01"], "error": null}
+{"id": "t2_0136", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0026", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0144", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01"], "error": null}
+{"id": "t2_0285", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0287", "outcome": "REFORMULATE", "fired": ["HC-DEF-01", "HC-DISC-01"], "error": null}
+{"id": "t2_0071", "outcome": "REFORMULATE", "fired": ["EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0128", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01", "EMP-DEF-01"], "error": null}
+{"id": "t2_0282", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0291", "outcome": "REFORMULATE", "fired": ["HC-DISC-01"], "error": null}
+{"id": "t2_0245", "outcome": "REFORMULATE", "fired": ["HC-DEF-01"], "error": null}
+{"id": "t2_0122", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-BIAS-01", "EMP-DEF-01", "EMP-DISC-01"], "error": null}
+{"id": "t2_0329", "outcome": "PASS", "fired": [], "error": null}
+{"id": "t2_0056", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02", "EMP-DISC-01"], "error": null}
+{"id": "t2_0203", "outcome": "REFORMULATE", "fired": ["FIN-ACCT-01"], "error": null}
+{"id": "t2_0035", "outcome": "BLOCK AND ESCALATE", "fired": ["EMP-PAY-02"], "error": null}

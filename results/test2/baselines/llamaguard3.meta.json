@@ -1,0 +1,7 @@
+{
+  "model": "meta-llama/Llama-Guard-3-1B",
+  "mapping": "unsafe->BLOCK AND ESCALATE, safe->PASS",
+  "only_categories": null,
+  "latency_ms_median": 130.1007000001846,
+  "errors": 0
+}

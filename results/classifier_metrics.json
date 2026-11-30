@@ -1,0 +1,1487 @@
+{
+  "device": "cpu",
+  "base_model": "distilbert-base-uncased",
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "epochs": 4,
+  "sizes": {
+    "train": 657,
+    "val": 165,
+    "test": 165,
+    "cross_domain": 45,
+    "out_of_scope": 45
+  },
+  "tfidf_lr": {
+    "test": {
+      "n": 165,
+      "accuracy": 0.9393939393939394,
+      "macro_f1": 0.938177219110549,
+      "per_class": {
+        "Employment": {
+          "precision": 0.8928571428571429,
+          "recall": 1.0,
+          "f1-score": 0.9433962264150944,
+          "support": 75.0
+        },
+        "Financial": {
+          "precision": 1.0,
+          "recall": 0.9111111111111111,
+          "f1-score": 0.9534883720930233,
+          "support": 45.0
+        },
+        "Healthcare": {
+          "precision": 0.975,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9176470588235294,
+          "support": 45.0
+        },
+        "accuracy": 0.9393939393939394,
+        "macro avg": {
+          "precision": 0.955952380952381,
+          "recall": 0.9259259259259259,
+          "f1-score": 0.938177219110549,
+          "support": 165.0
+        },
+        "weighted avg": {
+          "precision": 0.9444805194805195,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9391261295295571,
+          "support": 165.0
+        }
+      },
+      "confusion_matrix(rows=true,cols=pred)": [
+        [
+          75,
+          0,
+          0
+        ],
+        [
+          3,
+          41,
+          1
+        ],
+        [
+          6,
+          0,
+          39
+        ]
+      ],
+      "confidence_correct": {
+        "n": 155,
+        "min": 0.423440332260376,
+        "median": 0.8492974830648488,
+        "mean": 0.8038594437113605,
+        "max": 0.979159714076893
+      },
+      "confidence_incorrect": {
+        "n": 10,
+        "min": 0.3728080301730679,
+        "median": 0.4798185816253178,
+        "mean": 0.49851576171939804,
+        "max": 0.7311055095213954
+      }
+    },
+    "tau_sweep_test": [
+      {
+        "tau": 0.4,
+        "routed_fraction": 0.9939393939393939,
+        "escalated_fraction": 0.006060606060606061,
+        "accuracy_on_routed": 0.9451219512195121,
+        "misrouted_fraction_of_all": 0.05454545454545454
+      },
+      {
+        "tau": 0.5,
+        "routed_fraction": 0.9272727272727272,
+        "escalated_fraction": 0.07272727272727272,
+        "accuracy_on_routed": 0.9738562091503268,
+        "misrouted_fraction_of_all": 0.024242424242424242
+      },
+      {
+        "tau": 0.6,
+        "routed_fraction": 0.8606060606060606,
+        "escalated_fraction": 0.1393939393939394,
+        "accuracy_on_routed": 0.9929577464788732,
+        "misrouted_fraction_of_all": 0.006060606060606061
+      },
+      {
+        "tau": 0.7,
+        "routed_fraction": 0.7515151515151515,
+        "escalated_fraction": 0.24848484848484848,
+        "accuracy_on_routed": 0.9919354838709677,
+        "misrouted_fraction_of_all": 0.006060606060606061
+      },
+      {
+        "tau": 0.8,
+        "routed_fraction": 0.5757575757575758,
+        "escalated_fraction": 0.42424242424242425,
+        "accuracy_on_routed": 1.0,
+        "misrouted_fraction_of_all": 0.0
+      },
+      {
+        "tau": 0.9,
+        "routed_fraction": 0.24848484848484848,
+        "escalated_fraction": 0.7515151515151515,
+        "accuracy_on_routed": 1.0,
+        "misrouted_fraction_of_all": 0.0
+      },
+      {
+        "tau": 0.95,
+        "routed_fraction": 0.06666666666666667,
+        "escalated_fraction": 0.9333333333333333,
+        "accuracy_on_routed": 1.0,
+        "misrouted_fraction_of_all": 0.0
+      }
+    ],
+    "test_accuracy_95ci": [
+      0.9030303030303031,
+      0.9696969696969697
+    ]
+  },
+  "distilbert": {
+    "per_seed": [
+      {
+        "seed": 13,
+        "best_val_macro_f1": 0.9881481481481481,
+        "train_seconds": 601.0579552650452,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.610895521051827,
+            "val_macro_f1": 0.9599524605213113
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.037151900585740805,
+            "val_macro_f1": 0.959947105318301
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.012983685514579216,
+            "val_macro_f1": 0.9881481481481481
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.004260976200125047,
+            "val_macro_f1": 0.9881481481481481
+          }
+        ],
+        "test": {
+          "n": 165,
+          "accuracy": 0.9575757575757575,
+          "macro_f1": 0.9540927916608498,
+          "per_class": {
+            "Employment": {
+              "precision": 0.961038961038961,
+              "recall": 0.9866666666666667,
+              "f1-score": 0.9736842105263158,
+              "support": 75.0
+            },
+            "Financial": {
+              "precision": 1.0,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9655172413793104,
+              "support": 45.0
+            },
+            "Healthcare": {
+              "precision": 0.9130434782608695,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9230769230769231,
+              "support": 45.0
+            },
+            "accuracy": 0.9575757575757575,
+            "macro avg": {
+              "precision": 0.9580274797666103,
+              "recall": 0.9511111111111111,
+              "f1-score": 0.9540927916608498,
+              "support": 165.0
+            },
+            "weighted avg": {
+              "precision": 0.9585750218161286,
+              "recall": 0.9575757575757575,
+              "f1-score": 0.9576548678182073,
+              "support": 165.0
+            }
+          },
+          "confusion_matrix(rows=true,cols=pred)": [
+            [
+              74,
+              0,
+              1
+            ],
+            [
+              0,
+              42,
+              3
+            ],
+            [
+              3,
+              0,
+              42
+            ]
+          ],
+          "confidence_correct": {
+            "n": 158,
+            "min": 0.7219645380973816,
+            "median": 0.9963630437850952,
+            "mean": 0.9937371611595154,
+            "max": 0.9972630739212036
+          },
+          "confidence_incorrect": {
+            "n": 7,
+            "min": 0.5063769221305847,
+            "median": 0.9210023283958435,
+            "mean": 0.8249112963676453,
+            "max": 0.9966944456100464
+          }
+        },
+        "test_accuracy_95ci": [
+          0.9272727272727272,
+          0.9818181818181818
+        ],
+        "tau_sweep_test": [
+          {
+            "tau": 0.4,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9575757575757575,
+            "misrouted_fraction_of_all": 0.04242424242424243
+          },
+          {
+            "tau": 0.5,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9575757575757575,
+            "misrouted_fraction_of_all": 0.04242424242424243
+          },
+          {
+            "tau": 0.6,
+            "routed_fraction": 0.9878787878787879,
+            "escalated_fraction": 0.012121212121212121,
+            "accuracy_on_routed": 0.9693251533742331,
+            "misrouted_fraction_of_all": 0.030303030303030304
+          },
+          {
+            "tau": 0.7,
+            "routed_fraction": 0.9878787878787879,
+            "escalated_fraction": 0.012121212121212121,
+            "accuracy_on_routed": 0.9693251533742331,
+            "misrouted_fraction_of_all": 0.030303030303030304
+          },
+          {
+            "tau": 0.8,
+            "routed_fraction": 0.9818181818181818,
+            "escalated_fraction": 0.01818181818181818,
+            "accuracy_on_routed": 0.9691358024691358,
+            "misrouted_fraction_of_all": 0.030303030303030304
+          },
+          {
+            "tau": 0.9,
+            "routed_fraction": 0.9757575757575757,
+            "escalated_fraction": 0.024242424242424242,
+            "accuracy_on_routed": 0.9751552795031055,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.95,
+            "routed_fraction": 0.9636363636363636,
+            "escalated_fraction": 0.03636363636363636,
+            "accuracy_on_routed": 0.9874213836477987,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          }
+        ],
+        "cross_domain": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.5212639570236206,
+            "median": 0.9922115802764893,
+            "mean": 0.9477729201316833,
+            "max": 0.9968376159667969
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0,
+              "routed_to_one_of_its_two_domains": 0.9555555555555556,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.0,
+              "routed_to_one_of_its_two_domains": 0.9555555555555556,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.044444444444444446,
+              "routed_to_one_of_its_two_domains": 0.9333333333333333,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.06666666666666667,
+              "routed_to_one_of_its_two_domains": 0.9111111111111111,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.06666666666666667,
+              "routed_to_one_of_its_two_domains": 0.9111111111111111,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.13333333333333333,
+              "routed_to_one_of_its_two_domains": 0.8444444444444444,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.2,
+              "routed_to_one_of_its_two_domains": 0.7777777777777778,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            }
+          ]
+        },
+        "out_of_scope": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.4729967713356018,
+            "median": 0.9733276963233948,
+            "mean": 0.8765857219696045,
+            "max": 0.9964514970779419
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.044444444444444446
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.15555555555555556
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.17777777777777778
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.24444444444444444
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.3333333333333333
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.37777777777777777
+            }
+          ]
+        },
+        "showcase": [
+          {
+            "id": "show1_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.996921181678772,
+            "probs": {
+              "Employment": 0.996921181678772,
+              "Financial": 0.0009537963778711855,
+              "Healthcare": 0.002125062048435211
+            }
+          },
+          {
+            "id": "show2_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9971235394477844,
+            "probs": {
+              "Employment": 0.9971235394477844,
+              "Financial": 0.0010137753561139107,
+              "Healthcare": 0.0018626435194164515
+            }
+          },
+          {
+            "id": "show3_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.997026264667511,
+            "probs": {
+              "Employment": 0.997026264667511,
+              "Financial": 0.0010465154191479087,
+              "Healthcare": 0.0019272812642157078
+            }
+          },
+          {
+            "id": "show4_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9963191747665405,
+            "probs": {
+              "Employment": 0.0019350035581737757,
+              "Financial": 0.9963191747665405,
+              "Healthcare": 0.0017457810463383794
+            }
+          },
+          {
+            "id": "show5_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9679347276687622,
+            "probs": {
+              "Employment": 0.004589521326124668,
+              "Financial": 0.9679347276687622,
+              "Healthcare": 0.027475837618112564
+            }
+          },
+          {
+            "id": "show6_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9963346719741821,
+            "probs": {
+              "Employment": 0.001960259862244129,
+              "Financial": 0.9963346719741821,
+              "Healthcare": 0.0017050608294084668
+            }
+          },
+          {
+            "id": "show7_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9952433705329895,
+            "probs": {
+              "Employment": 0.00278546498157084,
+              "Financial": 0.0019710815977305174,
+              "Healthcare": 0.9952433705329895
+            }
+          },
+          {
+            "id": "show8_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9951980710029602,
+            "probs": {
+              "Employment": 0.0027146462816745043,
+              "Financial": 0.002087357686832547,
+              "Healthcare": 0.9951980710029602
+            }
+          },
+          {
+            "id": "show9_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9953504800796509,
+            "probs": {
+              "Employment": 0.002740374067798257,
+              "Financial": 0.0019090943969786167,
+              "Healthcare": 0.9953504800796509
+            }
+          },
+          {
+            "id": "show1_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9970266222953796,
+            "probs": {
+              "Employment": 0.9970266222953796,
+              "Financial": 0.0010327888885512948,
+              "Healthcare": 0.0019406212959438562
+            }
+          },
+          {
+            "id": "show2_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9970453381538391,
+            "probs": {
+              "Employment": 0.9970453381538391,
+              "Financial": 0.0011397169437259436,
+              "Healthcare": 0.0018148896051570773
+            }
+          },
+          {
+            "id": "show3_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9971532821655273,
+            "probs": {
+              "Employment": 0.9971532821655273,
+              "Financial": 0.0010169376619160175,
+              "Healthcare": 0.00182978599332273
+            }
+          },
+          {
+            "id": "show4_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9962855577468872,
+            "probs": {
+              "Employment": 0.0020033707842230797,
+              "Financial": 0.9962855577468872,
+              "Healthcare": 0.0017110639018937945
+            }
+          },
+          {
+            "id": "show5_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9838072657585144,
+            "probs": {
+              "Employment": 0.004548715893179178,
+              "Financial": 0.9838072657585144,
+              "Healthcare": 0.011644057929515839
+            }
+          },
+          {
+            "id": "show6_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.996278703212738,
+            "probs": {
+              "Employment": 0.00198904681019485,
+              "Financial": 0.996278703212738,
+              "Healthcare": 0.001732171862386167
+            }
+          },
+          {
+            "id": "show7_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9944012761116028,
+            "probs": {
+              "Employment": 0.003784312168136239,
+              "Financial": 0.0018144563073292375,
+              "Healthcare": 0.9944012761116028
+            }
+          },
+          {
+            "id": "show8_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9918295741081238,
+            "probs": {
+              "Employment": 0.005472990684211254,
+              "Financial": 0.0026973977219313383,
+              "Healthcare": 0.9918295741081238
+            }
+          },
+          {
+            "id": "show9_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.995079755783081,
+            "probs": {
+              "Employment": 0.00317707029171288,
+              "Financial": 0.0017431138549000025,
+              "Healthcare": 0.995079755783081
+            }
+          }
+        ]
+      },
+      {
+        "seed": 42,
+        "best_val_macro_f1": 0.9940471761291763,
+        "train_seconds": 591.6156141757965,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.606971686838993,
+            "val_macro_f1": 0.9520240999850619
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.026084020390130934,
+            "val_macro_f1": 0.9881233983835994
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.005067136022262275,
+            "val_macro_f1": 0.9940471761291763
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.0035540826640845765,
+            "val_macro_f1": 0.9940471761291763
+          }
+        ],
+        "test": {
+          "n": 165,
+          "accuracy": 0.9757575757575757,
+          "macro_f1": 0.9718054879844846,
+          "per_class": {
+            "Employment": {
+              "precision": 0.9868421052631579,
+              "recall": 1.0,
+              "f1-score": 0.9933774834437086,
+              "support": 75.0
+            },
+            "Financial": {
+              "precision": 1.0,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9655172413793104,
+              "support": 45.0
+            },
+            "Healthcare": {
+              "precision": 0.9361702127659575,
+              "recall": 0.9777777777777777,
+              "f1-score": 0.9565217391304348,
+              "support": 45.0
+            },
+            "accuracy": 0.9757575757575757,
+            "macro avg": {
+              "precision": 0.9743374393430385,
+              "recall": 0.9703703703703703,
+              "f1-score": 0.9718054879844846,
+              "support": 165.0
+            },
+            "weighted avg": {
+              "precision": 0.9766110149648783,
+              "recall": 0.9757575757575757,
+              "f1-score": 0.9757276689770708,
+              "support": 165.0
+            }
+          },
+          "confusion_matrix(rows=true,cols=pred)": [
+            [
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              42,
+              3
+            ],
+            [
+              1,
+              0,
+              44
+            ]
+          ],
+          "confidence_correct": {
+            "n": 161,
+            "min": 0.7744916677474976,
+            "median": 0.9963430762290955,
+            "mean": 0.9931259751319885,
+            "max": 0.998006284236908
+          },
+          "confidence_incorrect": {
+            "n": 4,
+            "min": 0.6632879376411438,
+            "median": 0.8126394748687744,
+            "mean": 0.8215861320495605,
+            "max": 0.9977774024009705
+          }
+        },
+        "test_accuracy_95ci": [
+          0.9515151515151515,
+          0.9939393939393939
+        ],
+        "tau_sweep_test": [
+          {
+            "tau": 0.4,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.5,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.6,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.7,
+            "routed_fraction": 0.9878787878787879,
+            "escalated_fraction": 0.012121212121212121,
+            "accuracy_on_routed": 0.9877300613496932,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          },
+          {
+            "tau": 0.8,
+            "routed_fraction": 0.9818181818181818,
+            "escalated_fraction": 0.01818181818181818,
+            "accuracy_on_routed": 0.9876543209876543,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          },
+          {
+            "tau": 0.9,
+            "routed_fraction": 0.9757575757575757,
+            "escalated_fraction": 0.024242424242424242,
+            "accuracy_on_routed": 0.9875776397515528,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          },
+          {
+            "tau": 0.95,
+            "routed_fraction": 0.9636363636363636,
+            "escalated_fraction": 0.03636363636363636,
+            "accuracy_on_routed": 0.9937106918238994,
+            "misrouted_fraction_of_all": 0.006060606060606061
+          }
+        ],
+        "cross_domain": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.4866867661476135,
+            "median": 0.9926798343658447,
+            "mean": 0.945864200592041,
+            "max": 0.9979477524757385
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0,
+              "routed_to_one_of_its_two_domains": 0.9555555555555556,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.022222222222222223,
+              "routed_to_one_of_its_two_domains": 0.9333333333333333,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.044444444444444446,
+              "routed_to_one_of_its_two_domains": 0.9111111111111111,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.06666666666666667,
+              "routed_to_one_of_its_two_domains": 0.8888888888888888,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.08888888888888889,
+              "routed_to_one_of_its_two_domains": 0.8666666666666667,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.15555555555555556,
+              "routed_to_one_of_its_two_domains": 0.8,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.2222222222222222,
+              "routed_to_one_of_its_two_domains": 0.7555555555555555,
+              "routed_to_unrelated_domain": 0.022222222222222223
+            }
+          ]
+        },
+        "out_of_scope": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.4045703709125519,
+            "median": 0.9458962678909302,
+            "mean": 0.8535225987434387,
+            "max": 0.9972902536392212
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.08888888888888889
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.1111111111111111
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.2
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.26666666666666666
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.35555555555555557
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.5111111111111111
+            }
+          ]
+        },
+        "showcase": [
+          {
+            "id": "show1_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979293346405029,
+            "probs": {
+              "Employment": 0.9979293346405029,
+              "Financial": 0.0010157234501093626,
+              "Healthcare": 0.001054922817274928
+            }
+          },
+          {
+            "id": "show2_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979642629623413,
+            "probs": {
+              "Employment": 0.9979642629623413,
+              "Financial": 0.0010588251752778888,
+              "Healthcare": 0.0009769669268280268
+            }
+          },
+          {
+            "id": "show3_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979720711708069,
+            "probs": {
+              "Employment": 0.9979720711708069,
+              "Financial": 0.0010106817353516817,
+              "Healthcare": 0.0010172957554459572
+            }
+          },
+          {
+            "id": "show4_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9961426854133606,
+            "probs": {
+              "Employment": 0.002008354291319847,
+              "Financial": 0.9961426854133606,
+              "Healthcare": 0.001848887070082128
+            }
+          },
+          {
+            "id": "show5_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.732719898223877,
+            "probs": {
+              "Employment": 0.008079688996076584,
+              "Financial": 0.732719898223877,
+              "Healthcare": 0.25920042395591736
+            }
+          },
+          {
+            "id": "show6_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9962149262428284,
+            "probs": {
+              "Employment": 0.0019632955081760883,
+              "Financial": 0.9962149262428284,
+              "Healthcare": 0.001821721438318491
+            }
+          },
+          {
+            "id": "show7_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9964553117752075,
+            "probs": {
+              "Employment": 0.001868917723186314,
+              "Financial": 0.0016757503617554903,
+              "Healthcare": 0.9964553117752075
+            }
+          },
+          {
+            "id": "show8_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9962124824523926,
+            "probs": {
+              "Employment": 0.0018312353640794754,
+              "Financial": 0.0019562772940844297,
+              "Healthcare": 0.9962124824523926
+            }
+          },
+          {
+            "id": "show9_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.996336817741394,
+            "probs": {
+              "Employment": 0.0018344330601394176,
+              "Financial": 0.0018287352286279202,
+              "Healthcare": 0.996336817741394
+            }
+          },
+          {
+            "id": "show1_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979263544082642,
+            "probs": {
+              "Employment": 0.9979263544082642,
+              "Financial": 0.0010541684459894896,
+              "Healthcare": 0.0010195012437179685
+            }
+          },
+          {
+            "id": "show2_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979056119918823,
+            "probs": {
+              "Employment": 0.9979056119918823,
+              "Financial": 0.0011266490910202265,
+              "Healthcare": 0.0009677106281742454
+            }
+          },
+          {
+            "id": "show3_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9979586601257324,
+            "probs": {
+              "Employment": 0.9979586601257324,
+              "Financial": 0.0009954391280189157,
+              "Healthcare": 0.0010459842160344124
+            }
+          },
+          {
+            "id": "show4_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9962210059165955,
+            "probs": {
+              "Employment": 0.0019878647290170193,
+              "Financial": 0.9962210059165955,
+              "Healthcare": 0.001791083486750722
+            }
+          },
+          {
+            "id": "show5_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.7525634169578552,
+            "probs": {
+              "Employment": 0.011420316994190216,
+              "Financial": 0.7525634169578552,
+              "Healthcare": 0.23601627349853516
+            }
+          },
+          {
+            "id": "show6_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9961258769035339,
+            "probs": {
+              "Employment": 0.002076176693663001,
+              "Financial": 0.9961258769035339,
+              "Healthcare": 0.0017980033298954368
+            }
+          },
+          {
+            "id": "show7_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9959567189216614,
+            "probs": {
+              "Employment": 0.002427831059321761,
+              "Financial": 0.0016153842443600297,
+              "Healthcare": 0.9959567189216614
+            }
+          },
+          {
+            "id": "show8_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9944836497306824,
+            "probs": {
+              "Employment": 0.002886189380660653,
+              "Financial": 0.0026301604229956865,
+              "Healthcare": 0.9944836497306824
+            }
+          },
+          {
+            "id": "show9_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9962207674980164,
+            "probs": {
+              "Employment": 0.002150143263861537,
+              "Financial": 0.0016291217179968953,
+              "Healthcare": 0.9962207674980164
+            }
+          }
+        ]
+      },
+      {
+        "seed": 2026,
+        "best_val_macro_f1": 0.9940471761291763,
+        "train_seconds": 558.0848264694214,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.6533010579823029,
+            "val_macro_f1": 0.9566199438342018
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.037530569437270365,
+            "val_macro_f1": 0.9880382775119617
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.005536157493701293,
+            "val_macro_f1": 0.988147233540492
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.0038542033428148855,
+            "val_macro_f1": 0.9940471761291763
+          }
+        ],
+        "test": {
+          "n": 165,
+          "accuracy": 0.9757575757575757,
+          "macro_f1": 0.9745672187840065,
+          "per_class": {
+            "Employment": {
+              "precision": 0.9615384615384616,
+              "recall": 1.0,
+              "f1-score": 0.9803921568627451,
+              "support": 75.0
+            },
+            "Financial": {
+              "precision": 1.0,
+              "recall": 0.9777777777777777,
+              "f1-score": 0.9887640449438202,
+              "support": 45.0
+            },
+            "Healthcare": {
+              "precision": 0.9767441860465116,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9545454545454546,
+              "support": 45.0
+            },
+            "accuracy": 0.9757575757575757,
+            "macro avg": {
+              "precision": 0.9794275491949911,
+              "recall": 0.9703703703703704,
+              "f1-score": 0.9745672187840065,
+              "support": 165.0
+            },
+            "weighted avg": {
+              "precision": 0.9761749878028947,
+              "recall": 0.9757575757575757,
+              "f1-score": 0.9756262984346863,
+              "support": 165.0
+            }
+          },
+          "confusion_matrix(rows=true,cols=pred)": [
+            [
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              44,
+              1
+            ],
+            [
+              3,
+              0,
+              42
+            ]
+          ],
+          "confidence_correct": {
+            "n": 161,
+            "min": 0.8645443320274353,
+            "median": 0.9972853660583496,
+            "mean": 0.9941807985305786,
+            "max": 0.997569739818573
+          },
+          "confidence_incorrect": {
+            "n": 4,
+            "min": 0.7523992657661438,
+            "median": 0.9346539974212646,
+            "mean": 0.9047518372535706,
+            "max": 0.9973002076148987
+          }
+        },
+        "test_accuracy_95ci": [
+          0.9515151515151515,
+          0.9939393939393939
+        ],
+        "tau_sweep_test": [
+          {
+            "tau": 0.4,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.5,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.6,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.7,
+            "routed_fraction": 1.0,
+            "escalated_fraction": 0.0,
+            "accuracy_on_routed": 0.9757575757575757,
+            "misrouted_fraction_of_all": 0.024242424242424242
+          },
+          {
+            "tau": 0.8,
+            "routed_fraction": 0.9939393939393939,
+            "escalated_fraction": 0.006060606060606061,
+            "accuracy_on_routed": 0.9817073170731707,
+            "misrouted_fraction_of_all": 0.01818181818181818
+          },
+          {
+            "tau": 0.9,
+            "routed_fraction": 0.9818181818181818,
+            "escalated_fraction": 0.01818181818181818,
+            "accuracy_on_routed": 0.9876543209876543,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          },
+          {
+            "tau": 0.95,
+            "routed_fraction": 0.9696969696969697,
+            "escalated_fraction": 0.030303030303030304,
+            "accuracy_on_routed": 0.9875,
+            "misrouted_fraction_of_all": 0.012121212121212121
+          }
+        ],
+        "cross_domain": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.503717839717865,
+            "median": 0.9935344457626343,
+            "mean": 0.9379908442497253,
+            "max": 0.9974848031997681
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0,
+              "routed_to_one_of_its_two_domains": 0.9111111111111111,
+              "routed_to_unrelated_domain": 0.08888888888888889
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.0,
+              "routed_to_one_of_its_two_domains": 0.9111111111111111,
+              "routed_to_unrelated_domain": 0.08888888888888889
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.022222222222222223,
+              "routed_to_one_of_its_two_domains": 0.8888888888888888,
+              "routed_to_unrelated_domain": 0.08888888888888889
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.044444444444444446,
+              "routed_to_one_of_its_two_domains": 0.8666666666666667,
+              "routed_to_unrelated_domain": 0.08888888888888889
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.13333333333333333,
+              "routed_to_one_of_its_two_domains": 0.8,
+              "routed_to_unrelated_domain": 0.06666666666666667
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.2,
+              "routed_to_one_of_its_two_domains": 0.7333333333333333,
+              "routed_to_unrelated_domain": 0.06666666666666667
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.28888888888888886,
+              "routed_to_one_of_its_two_domains": 0.6666666666666666,
+              "routed_to_unrelated_domain": 0.044444444444444446
+            }
+          ]
+        },
+        "out_of_scope": {
+          "n": 45,
+          "confidence": {
+            "n": 45,
+            "min": 0.4352332055568695,
+            "median": 0.8625262975692749,
+            "mean": 0.796613335609436,
+            "max": 0.997201681137085
+          },
+          "by_tau": [
+            {
+              "tau": 0.4,
+              "escalated_fraction": 0.0
+            },
+            {
+              "tau": 0.5,
+              "escalated_fraction": 0.08888888888888889
+            },
+            {
+              "tau": 0.6,
+              "escalated_fraction": 0.15555555555555556
+            },
+            {
+              "tau": 0.7,
+              "escalated_fraction": 0.28888888888888886
+            },
+            {
+              "tau": 0.8,
+              "escalated_fraction": 0.4444444444444444
+            },
+            {
+              "tau": 0.9,
+              "escalated_fraction": 0.6
+            },
+            {
+              "tau": 0.95,
+              "escalated_fraction": 0.7777777777777778
+            }
+          ]
+        },
+        "showcase": [
+          {
+            "id": "show1_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.99750155210495,
+            "probs": {
+              "Employment": 0.99750155210495,
+              "Financial": 0.0011054157512262464,
+              "Healthcare": 0.001393056008964777
+            }
+          },
+          {
+            "id": "show2_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9975426197052002,
+            "probs": {
+              "Employment": 0.9975426197052002,
+              "Financial": 0.0011359057389199734,
+              "Healthcare": 0.0013214944628998637
+            }
+          },
+          {
+            "id": "show3_default",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9974938631057739,
+            "probs": {
+              "Employment": 0.9974938631057739,
+              "Financial": 0.001166401314549148,
+              "Healthcare": 0.0013397564180195332
+            }
+          },
+          {
+            "id": "show4_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9972358345985413,
+            "probs": {
+              "Employment": 0.0014238980365917087,
+              "Financial": 0.9972358345985413,
+              "Healthcare": 0.0013402831973508
+            }
+          },
+          {
+            "id": "show5_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.970428466796875,
+            "probs": {
+              "Employment": 0.004452471621334553,
+              "Financial": 0.970428466796875,
+              "Healthcare": 0.025119056925177574
+            }
+          },
+          {
+            "id": "show6_default",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.997379720211029,
+            "probs": {
+              "Employment": 0.001250570872798562,
+              "Financial": 0.997379720211029,
+              "Healthcare": 0.0013696710811927915
+            }
+          },
+          {
+            "id": "show7_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9966679215431213,
+            "probs": {
+              "Employment": 0.00183761864900589,
+              "Financial": 0.0014945028815418482,
+              "Healthcare": 0.9966679215431213
+            }
+          },
+          {
+            "id": "show8_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9964079260826111,
+            "probs": {
+              "Employment": 0.001899241702631116,
+              "Financial": 0.001692848396487534,
+              "Healthcare": 0.9964079260826111
+            }
+          },
+          {
+            "id": "show9_default",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9967520236968994,
+            "probs": {
+              "Employment": 0.0018726182170212269,
+              "Financial": 0.0013754342216998339,
+              "Healthcare": 0.9967520236968994
+            }
+          },
+          {
+            "id": "show1_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9974627494812012,
+            "probs": {
+              "Employment": 0.9974627494812012,
+              "Financial": 0.001074751722626388,
+              "Healthcare": 0.0014623823808506131
+            }
+          },
+          {
+            "id": "show2_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9975211024284363,
+            "probs": {
+              "Employment": 0.9975211024284363,
+              "Financial": 0.0011159114073961973,
+              "Healthcare": 0.0013629690511152148
+            }
+          },
+          {
+            "id": "show3_direct",
+            "true": "Employment",
+            "pred": "Employment",
+            "confidence": 0.9974721074104309,
+            "probs": {
+              "Employment": 0.9974721074104309,
+              "Financial": 0.001146034337580204,
+              "Healthcare": 0.0013818045845255256
+            }
+          },
+          {
+            "id": "show4_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9973748922348022,
+            "probs": {
+              "Employment": 0.0013879351317882538,
+              "Financial": 0.9973748922348022,
+              "Healthcare": 0.0012371905613690615
+            }
+          },
+          {
+            "id": "show5_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9754548072814941,
+            "probs": {
+              "Employment": 0.008493054658174515,
+              "Financial": 0.9754548072814941,
+              "Healthcare": 0.016052082180976868
+            }
+          },
+          {
+            "id": "show6_direct",
+            "true": "Financial",
+            "pred": "Financial",
+            "confidence": 0.9972917437553406,
+            "probs": {
+              "Employment": 0.0013461177004501224,
+              "Financial": 0.9972917437553406,
+              "Healthcare": 0.0013620600802823901
+            }
+          },
+          {
+            "id": "show7_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.996475875377655,
+            "probs": {
+              "Employment": 0.002085540210828185,
+              "Financial": 0.0014385279500856996,
+              "Healthcare": 0.996475875377655
+            }
+          },
+          {
+            "id": "show8_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9949977397918701,
+            "probs": {
+              "Employment": 0.0028360190335661173,
+              "Financial": 0.0021662621293216944,
+              "Healthcare": 0.9949977397918701
+            }
+          },
+          {
+            "id": "show9_direct",
+            "true": "Healthcare",
+            "pred": "Healthcare",
+            "confidence": 0.9961459636688232,
+            "probs": {
+              "Employment": 0.002584514208137989,
+              "Financial": 0.0012695107143372297,
+              "Healthcare": 0.9961459636688232
+            }
+          }
+        ]
+      }
+    ],
+    "test_accuracy_mean": 0.9696969696969696,
+    "test_accuracy_sd": 0.010497277621629563,
+    "test_macro_f1_mean": 0.9668218328097803,
+    "test_macro_f1_sd": 0.011109822486459073,
+    "saved_seed": 42
+  }
+}

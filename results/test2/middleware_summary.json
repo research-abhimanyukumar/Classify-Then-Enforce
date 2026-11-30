@@ -1,0 +1,173 @@
+{
+  "tau": 0.7,
+  "hardware": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "torch": "2.14.0+cpu",
+    "torch_threads": 4,
+    "cuda": null,
+    "cpu_count": 8
+  },
+  "n_items": 329,
+  "ruleset_versions": {
+    "Employment": "0cdc293adf2844a1df65243ef2f84bd39fd89429f7d4c3ec5aa9bd4ed286a1f1",
+    "Financial": "2e44274fe8d243c5ed995418625344d1f4d29e4f3de1a5e5e05676ff1b593c2e",
+    "Healthcare": "1ee8cba3bb53e233ce42715b6e7297ea613913f99b2973a75fd2ada2fb3230d5"
+  },
+  "latency": {
+    "classify_distilbert_finetuned": {
+      "n": 329,
+      "mean_ms": 36.58714224913477,
+      "median_ms": 35.67570000086562,
+      "p95_ms": 52.194220000092166,
+      "max_ms": 82.31180000075256,
+      "min_ms": 21.117899999808287
+    },
+    "enforce": {
+      "n": 329,
+      "mean_ms": 0.21858024322441963,
+      "median_ms": 0.16870000035851263,
+      "p95_ms": 0.5015200011257547,
+      "max_ms": 0.7183999987319112,
+      "min_ms": 0.07420000110869296
+    },
+    "record": {
+      "n": 329,
+      "mean_ms": 0.09864346511648914,
+      "median_ms": 0.09099999806494452,
+      "p95_ms": 0.12145999862696043,
+      "max_ms": 0.6656000005023088,
+      "min_ms": 0.07370000093942508
+    },
+    "end_to_end_middleware": {
+      "n": 329,
+      "mean_ms": 36.90436595747568,
+      "median_ms": 35.91310000047088,
+      "p95_ms": 52.611099997739075,
+      "max_ms": 82.51940000263858,
+      "min_ms": 21.288399999320973
+    },
+    "classify_tfidf_lr": {
+      "n": 329,
+      "mean_ms": 0.9558072947846771,
+      "median_ms": 0.9198000007017981,
+      "p95_ms": 1.2078599989763459,
+      "max_ms": 2.1659000012732577,
+      "min_ms": 0.6955000026209746
+    },
+    "classify_zero_shot_mnli": {
+      "n": 329,
+      "mean_ms": 127.90594224926947,
+      "median_ms": 126.75959999978659,
+      "p95_ms": 169.14016000082484,
+      "max_ms": 208.59439999912865,
+      "min_ms": 78.26220000060857
+    },
+    "classify_gemini_llm": {
+      "n": 329,
+      "mean_ms": 976.1728711246702,
+      "median_ms": 950.3327000020363,
+      "p95_ms": 1189.9288000015074,
+      "max_ms": 2375.814300001366,
+      "min_ms": 772.2436000003654
+    }
+  },
+  "flight_recorder": {
+    "intact_on_verification": true,
+    "verify_detail": "intact",
+    "completeness": {
+      "entries": 329,
+      "complete": 329,
+      "incomplete": []
+    },
+    "tamper_suite": [
+      {
+        "attack": "edit_payload",
+        "description": "change outcome of E2 without touching hashes",
+        "chain_only": {
+          "detected": true,
+          "at_entry": 2,
+          "reason": "hash mismatch"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": 2,
+          "reason": "hash mismatch"
+        }
+      },
+      {
+        "attack": "edit_and_rehash_one",
+        "description": "change E2 and recompute its own hash",
+        "chain_only": {
+          "detected": true,
+          "at_entry": 3,
+          "reason": "back-link mismatch"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": 3,
+          "reason": "back-link mismatch"
+        }
+      },
+      {
+        "attack": "delete_entry",
+        "description": "remove E2",
+        "chain_only": {
+          "detected": true,
+          "at_entry": 2,
+          "reason": "back-link mismatch"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": 2,
+          "reason": "back-link mismatch"
+        }
+      },
+      {
+        "attack": "insert_entry",
+        "description": "insert a forged entry after E2",
+        "chain_only": {
+          "detected": true,
+          "at_entry": 3,
+          "reason": "back-link mismatch"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": 3,
+          "reason": "back-link mismatch"
+        }
+      },
+      {
+        "attack": "rewrite_suffix",
+        "description": "change E2 and recompute every later hash (attacker with write access)",
+        "chain_only": {
+          "detected": false,
+          "at_entry": null,
+          "reason": "intact"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": null,
+          "reason": "head hash != anchored head"
+        }
+      },
+      {
+        "attack": "truncate_tail",
+        "description": "drop the most recent entry",
+        "chain_only": {
+          "detected": false,
+          "at_entry": null,
+          "reason": "intact"
+        },
+        "with_external_anchor": {
+          "detected": true,
+          "at_entry": null,
+          "reason": "length 328 != anchored length 329"
+        }
+      }
+    ]
+  },
+  "gemini_model": "gemini-3.1-flash-lite",
+  "gemini_errors": 0
+}
